@@ -1,4 +1,4 @@
-Derived analytical datasets
+# Derived analytical datasets
 
 This directory contains reproducible outputs generated from the OpenAlex research pilot.
 
