@@ -131,3 +131,13 @@ The research aims to contribute to more transparent funding intelligence and pro
 ---
 
 *Research pilot: December 2026. Findings reflect the OpenAlex database at the time of extraction and may change as its records and classification systems are updated.*
+
+Technical pilot report
+
+The preliminary technical investigation is documented in the following report:
+
+OpenAlex Technical Pilot Report (PDF)
+
+The report presents the API extraction methods, provenance audit, metadata completeness assessment, health research cohort comparisons, preliminary topic and award-level validation, reproducibility checks and methodological limitations.
+
+It represents an exploratory proof of concept rather than a completed global health research funding landscape analysis.
